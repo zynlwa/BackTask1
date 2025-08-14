@@ -1,0 +1,21 @@
+﻿
+
+@model HomewVm
+@{
+
+	ViewData["Title"] = "Home Page";
+	var students = (List < Student > )ViewBag.Students;
+}
+<h1>Welcome</h1>
+<p>Name: @Model.Student.Name</p>
+<p>Group: @Model.Group.Name</p>
+<p>@ViewData["Message"]</p>
+<p>@ViewBag.WelcomeMessage</p>
+<p>@ViewBag.Message</p> 
+<p>@TempData["Message"]</p>
+<ul>
+	@foreach(var item in students)
+	{
+		<li>@item.Name</li>
+	}
+</ul>

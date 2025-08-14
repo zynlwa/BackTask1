@@ -1,0 +1,11 @@
+﻿
+@model List<Marka> 
+@{
+    ViewData["Title"] = "Home Page";
+}
+<ul>
+    @foreach(var marka in Model)
+    {
+        <li>@marka.Name</li>
+    }
+</ul>
