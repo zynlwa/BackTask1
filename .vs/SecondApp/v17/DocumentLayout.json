@@ -1,12 +1,190 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\migrations\\20250818054547_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\migrations\\20250818054547_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\data\\mentorappdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\data\\mentorappdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\models\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\models\\hero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|c:\\users\\zeyna\\onedrive\\desktop\\backend\\secondapp\\secondapp.mentorapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{05F6A7B5-DE5C-4A3B-B32F-66B6D260F5A4}|SecondApp.MentorApp\\SecondApp.MentorApp.csproj|solutionrelative:secondapp.mentorapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250818054547_initial.cs",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Migrations\\20250818054547_initial.cs",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Migrations\\20250818054547_initial.cs",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Migrations\\20250818054547_initial.cs",
+              "RelativeToolTip": "SecondApp.MentorApp\\Migrations\\20250818054547_initial.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:46:00.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MentorAppDb.cs",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Data\\MentorAppDb.cs",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Data\\MentorAppDb.cs",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Data\\MentorAppDb.cs",
+              "RelativeToolTip": "SecondApp.MentorApp\\Data\\MentorAppDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:25:20.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Hero.cs",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Models\\Hero.cs",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Models\\Hero.cs",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Models\\Hero.cs",
+              "RelativeToolTip": "SecondApp.MentorApp\\Models\\Hero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:22:53.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Views\\Pricing\\Index.cshtml",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Views\\Pricing\\Index.cshtml",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Views\\Pricing\\Index.cshtml",
+              "RelativeToolTip": "SecondApp.MentorApp\\Views\\Pricing\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:07:40.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PricingController.cs",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Controllers\\PricingController.cs",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Controllers\\PricingController.cs",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Controllers\\PricingController.cs",
+              "RelativeToolTip": "SecondApp.MentorApp\\Controllers\\PricingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:06:52.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SecondApp.MentorApp\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:04:18.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SecondApp.MentorApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAAJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:02:17.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SecondApp.MentorApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T04:54:28.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Program.cs",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Program.cs",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Program.cs",
+              "RelativeToolTip": "SecondApp.MentorApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:09:15.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SecondApp.MentorApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.MentorApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SecondApp.MentorApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:10:26.441Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
