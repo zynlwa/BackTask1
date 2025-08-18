@@ -1,14 +1,30 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using SecondApp.MentorApp.Data;
+using SecondApp.MentorApp.ViewModels;
+using System.Threading.Tasks;
 
 namespace SecondApp.MentorApp.Controllers;
 
 public class HomeController : Controller
 {
 
-
-    public IActionResult Index()
+    private readonly MentorAppDb _context;
+    public HomeController(MentorAppDb context)
     {
-        return View();
+        _context =context;
+    }
+    public async Task<IActionResult> Index()
+    {
+        var hero = await _context.Heroes.FirstOrDefaultAsync();
+        if (hero == null)
+            return NotFound("Not found");
+
+        HomeVm homeVm = new HomeVm()
+        {
+            Hero = hero
+        };
+        return View(homeVm);
     }
 
 }
