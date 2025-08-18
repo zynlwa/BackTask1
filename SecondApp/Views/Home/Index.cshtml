@@ -6,6 +6,10 @@
 <ul>
     @foreach(var marka in Model)
     {
-        <li>@marka.Name</li>
+        <li>
+            <a href="/model/index?markaId=@marka.Id">
+                @marka.Id @marka.Name
+            </a>
+          </li>
     }
 </ul>

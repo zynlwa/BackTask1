@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\zeyna\\source\\repos\\SecondApp\\SecondApp.Practice\\SecondApp.Practice.csproj",
+      "projectUniqueName": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.Practice\\SecondApp.Practice.csproj",
       "projectName": "SecondApp.Practice",
-      "projectPath": "C:\\Users\\zeyna\\source\\repos\\SecondApp\\SecondApp.Practice\\SecondApp.Practice.csproj",
+      "projectPath": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.Practice\\SecondApp.Practice.csproj",
       "packagesPath": "C:\\Users\\zeyna\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\zeyna\\source\\repos\\SecondApp\\SecondApp.Practice\\obj\\",
+      "outputPath": "C:\\Users\\zeyna\\OneDrive\\Desktop\\Backend\\SecondApp\\SecondApp.Practice\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

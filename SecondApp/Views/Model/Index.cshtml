@@ -1,0 +1,11 @@
+﻿@model List<Madel>
+<ul>
+	@foreach(var madel in Model ){
+		<li>
+			<a asp-controller="car" asp-action="index" asp-route-madelId="@madel.Id" >
+				@madel.Id @madel.Name 
+			</a>
+		</li>
+	}
+	
+</ul>

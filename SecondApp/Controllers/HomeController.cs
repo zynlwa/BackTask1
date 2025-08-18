@@ -1,7 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
 using SecondApp.Models;
-using System.Diagnostics;
-
 namespace SecondApp.Controllers
 {
     public class HomeController : Controller
