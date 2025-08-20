@@ -10,5 +10,7 @@ namespace SecondApp.MentorApp.Data
         }
 
         public DbSet<Hero> Heroes { get; set; }
+        public DbSet<WhyUs> WhyUses { get; set; }
+        public DbSet<Feature> Features { get; set; }
     }
 }

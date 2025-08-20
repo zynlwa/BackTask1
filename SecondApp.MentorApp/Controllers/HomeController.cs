@@ -22,7 +22,9 @@ public class HomeController : Controller
 
         HomeVm homeVm = new HomeVm()
         {
-            Hero = hero
+            Hero = hero,
+            WhyUses = await _context.WhyUses.ToListAsync(),
+            Features = await _context.Features.ToListAsync()
         };
         return View(homeVm);
     }
